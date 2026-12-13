@@ -1,0 +1,6 @@
+{
+  "name": "TengeRate — Быстрый конвертер валют",
+  "description": "Быстрый конвертер валют для Казахстана: курсы Нацбанка РК и сводные котировки, графики истории, расчёт с комиссией и работа офлайн.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
